@@ -45,3 +45,9 @@ Then, ensure you have Mason and TNHBGML from Thunderstore downloaded, and import
 Then, in R2MM/TMM settings, select "Browse profile folder" and find your mod under `BepInEx/plugins`. Inside your mod folder should be a new file called `bootstrap.dll`.
 
 Go back to your initial template folder (now your custom announcer folder) and place the bootstrap.dll inside the folder, next to `manifest.json`. You can now rezip your mod up and upload to Thunderstore.
+
+## Debugging
+
+If a voiceline is named incorrectly, it will say so in the console on startup.
+
+If a voiceline ID is missing any line, it will substitute from the base game voicelines and say so in the console.
