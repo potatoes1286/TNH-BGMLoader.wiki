@@ -25,4 +25,23 @@ As an example, let us look at `encryption_static.wav`. If you have three voiceli
 
 **However, it MUST start with encryption_static.**
 
+`example.wav` is reserved for the TnH Lobby. It plays when the user selects your mod. There can be several examples, and it will play a random example when selected.
+
 **Note for the template- `loot_token1` to  `loot_token5` are _not_ the same voice ID. They are five different voiceline IDs- not five voicelines for one voiceline ID.**
+
+## Custom Icon
+
+Thunderstore permits only a 256x256 icon, which is displayed by default in the announcer selector screen. You may want to have a higher quality image for the lobby screen.
+Place your high quality icon next to the `announceryamlfest.yaml` and name it `icon.png`.
+
+## Thunderstore release
+
+The template is conveniently already ready for Thunderstore upload, however, remember, it is still a template.
+
+Switch out the `icon.png`, and change the `manifest.json`. Zip up your mod, and name it according to `Author-ModName`- but we're not done yet.
+
+Then, ensure you have Mason and TNHBGML from Thunderstore downloaded, and import your mod. You can do so by going to settings in R2MM/TMM and selecting the import local mod function. Select your zip, and run the game. Ensure it works.
+
+Then, in R2MM/TMM settings, select "Browse profile folder" and find your mod under `BepInEx/plugins`. Inside your mod folder should be a new file called `bootstrap.dll`.
+
+Go back to your initial template folder (now your custom announcer folder) and place the bootstrap.dll inside the folder, next to `manifest.json`. You can now rezip your mod up and upload to Thunderstore.
