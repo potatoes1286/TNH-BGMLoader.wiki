@@ -58,7 +58,7 @@ If you're feeling particularly debuggy for whatever reason, PTNHBGML's config fi
 
 These voicelines exist, but as of U100 they are not used in any capacity.
 * `encryption_cascading`
-* `encryption_orthagonal`
+* `encryption_orthagonal` (Note: Reads orthag**o**nal, not orthag**a**nal. Autocorrect may screw you over.)
 * `encryption_polymorphic`
 * `encryption_refractive`
 * `game_lose_connection`
