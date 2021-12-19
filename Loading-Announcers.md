@@ -50,4 +50,21 @@ Go back to your initial template folder (now your custom announcer folder) and p
 
 If a voiceline is named incorrectly, it will say so in the console on startup.
 
-If a voiceline ID is missing any line, it will substitute from the base game voicelines and say so in the console.
+If a voiceline ID is missing any line, it will substitute from the base game voicelines and say so in the console upon starting a new TNH run.
+
+If you're feeling particularly debuggy for whatever reason, PTNHBGML's config file allows enabling debug messages. It's quite spammy, though.
+
+## Unused Voicelines
+
+These voicelines exist, but as of U100 they are not used in any capacity.
+* `encryption_cascading`
+* `encryption_orthagonal`
+* `encryption_polymorphic`
+* `encryption_refractive`
+* `game_lose_connection`
+* `game_lose_operator`
+* `loot_regen`
+* `loot_resource`
+* `loot_tool`
+
+(As of v2.0.1, PTNHBGML still expects these lines to exist and will send a message in your console for every unused voiceline not filled. This will be fixed soonish.)
