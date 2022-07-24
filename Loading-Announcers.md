@@ -42,13 +42,17 @@ The template is conveniently already ready for Thunderstore upload, however, rem
 
 If you are new to Thunderstore packaging, please [read their page on packaging.](https://h3vr.thunderstore.io/package/create/docs/)
 
-Switch out the `icon.png`, and change the `manifest.json`. Zip up your mod, and name it according to `Author-ModName`- but we're not done yet.
+Switch out the `icon.png`, and change the `manifest.json`.
 
-Then, ensure you have Mason and TNHBGML from Thunderstore downloaded, and import your mod. You can do so by going to settings in R2MM/TMM and selecting the import local mod function. Select your zip, and run the game. Ensure it works.
+Zip up the contents of the folder, and name your zip file `[Author]-[ModName]`.
+
+Then, download Mason and Potatoes' TNH BGM Loader. In R2MM/TSMM, go to Settings, and choose "Import local mod". Select your zip.
+
+Run the game, and ensure your mod works.
 
 Then, in R2MM/TMM settings, select "Browse profile folder" and find your mod under `BepInEx/plugins`. Inside your mod folder should be a new file called `bootstrap.dll`.
 
-Go back to your initial template folder (now your custom announcer folder) and place the bootstrap.dll inside the folder, next to `manifest.json`. You can now rezip your mod up and upload to Thunderstore.
+Open up your original zip file and copy the `bootstrap.dll` file over to the zip file, next to `manifest.json`. You can now upload your mod to Thunderstore.
 
 ## Debugging
 
