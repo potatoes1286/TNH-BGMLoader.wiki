@@ -6,7 +6,9 @@ When exporting audio lines to be used as an announcer, note that it must be expo
 
 ### Prepping for Loading
 
-First, prepare the yamlfest. In the template zip, navigate to `plugins/resources` and open `announceryamlfest.yaml` using any text editor. In there, rename `Example Announcer` to whatever name you prefer, and `h3vr.exampleannouncer` to a new GUID. Preferable form is `[yourname].[myannouncername]` in lowercaps no spaces only. (Conflicting GUIDs will result in only one loading.)
+First, prepare the "yamlfest". This is a text document which tells PTNHBGML your mod details. In the template zip, navigate to `plugins/resources` and open `announceryamlfest.yaml` using any text editor. In there, rename `Example Announcer` to whatever name you prefer, and `h3vr.exampleannouncer` to a new GUID. Preferable form is `[yourname].[myannouncername]` in lowercaps no spaces only. (Conflicting GUIDs will result in only one loading.)
+
+**NOTE: Do not change `project.yaml`. It is already set up.**
 
 Then open up the voicelines folder, located in `plugins/resources/voicelines`. Here, you can replace the base game voicelines with your own.
 
@@ -37,6 +39,8 @@ Place your high quality icon next to the `announceryamlfest.yaml` and name it `i
 ## Thunderstore release
 
 The template is conveniently already ready for Thunderstore upload, however, remember, it is still a template.
+
+If you are new to Thunderstore packaging, please [read their page on packaging.](https://h3vr.thunderstore.io/package/create/docs/)
 
 Switch out the `icon.png`, and change the `manifest.json`. Zip up your mod, and name it according to `Author-ModName`- but we're not done yet.
 
