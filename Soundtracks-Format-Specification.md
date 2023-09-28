@@ -283,7 +283,8 @@ Failure Sync: Aligns the end of the song with the failure time of the hold.
 May only be applied to `lo` and `medhi`.
 NOTE: The amount of time to failure sync is VARIABLE. Be careful! Make sure your song is long enough or else it WILL throw an error if the amount of time to reach failure is longer than the length of your song.
 The song preceeding (usually intro or transition) must be AT LEAST 5s LONG.
-Imcompatible with `st`.
+Note that the track is set to finish 3 seconds *after* the actual failure time, for some buffer zone.
+Incompatible with `st`.
 
 
 
