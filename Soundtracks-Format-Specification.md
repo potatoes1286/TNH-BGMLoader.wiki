@@ -4,7 +4,8 @@ Your file structure will look as such: (Make sure Mason is installed to create t
 
 ```
 username-modname/
-	resources/
+	plugins/
+		resources/
 	boostrap.dll
 	icon.png
 	manifest.json
