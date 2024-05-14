@@ -2,7 +2,7 @@ The template announcer can be found [here.](https://drive.google.com/file/d/1Hw2
 
 ### Exporting Audio Lines
 
-When exporting audio lines to be used as an announcer, note that it must be exported as a WAV file. Non-WAV files will not be loaded.
+When exporting audio lines to be used as an announcer, note that it must be exported as a WAV file in 16, 24, or 32 bit format. Non-WAV files will not be loaded. Similarly with other formats of WAV. If unsure, test, and if no audio is played, import your sounds into Audacity and export in said format.
 
 ### Prepping for Loading
 
