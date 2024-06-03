@@ -73,8 +73,26 @@ You can change the last bit part to whatever you want as a name. Just don't put 
 
 Congratulations! You've done the absolute bare minimum to make a soundtrack mod! Boot up your game and enjoy your jams.
 
+Now it's time to package up your song for the world to experience.
 
+For most of this, i'll defer you to [Thunderstore's packaging format.](https://h3vr.thunderstore.io/package/create/docs/)
 
+However- there is one tiny thing you have to do. Place your "resources" folder into another folder called "plugins". It should now look like this.
+
+```
+CoolAssUsername-Lame_Song/
+	plugins/
+		resources/
+			...
+	bootstrap.dll
+	icon.png
+	manifest.json
+	project.yaml
+	README.md
+	CHANGELOG.md (May not exist.)
+```
+
+Put it all into a .zip file, and upload to thunderstore.
 
 
 "But I want to know more!"
