@@ -345,20 +345,23 @@ Incompatible with `st`.
 
 ## Trackset Metadata
 
+(Please note that the below metadata are Institution specific. They make no difference outside of Institution.
+
 ```
 center
 	Makes the trackset play only on central in Institution.
 north
-	Makes the trackset play only on central in Government.
+	Makes the trackset play only in Government in Institution.
 south
-	Makes the trackset play only on central in Industry.
+	Makes the trackset play only in Industry in Institution.
 west
-	Makes the trackset play only on central in Temple.
+	Makes the trackset play only in Temple in Institution.
 east
-	Makes the trackset play only on central in Power.
+	Makes the trackset play only in Power in Institution.
 anyreg - Any Region
 	Makes the trackset play on any region.
-	Please not *not* adding this on a trackset will make it act as a fallback trackset (Never played unless no other tracksets to play).
+	Please not *not* adding this on a trackset will make it act as a fallback trackset
+	(Never played unless no other tracksets to play).
 nsbr - No Switch Between Regions
 	Does not switch tracks when crossing regions. When selected, will continue to play until hold.
 ```
