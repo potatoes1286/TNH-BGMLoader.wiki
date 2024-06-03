@@ -1,0 +1,38 @@
+This is a short article to bring you to speed with new updates, for mod developers.
+
+## Update
+
+### 4.1.0
+
+#### Track Types
+
+Added alert theme. It is located in the same location the take theme is.
+
+	alert - Optional
+		Plays whenever in a fight with Sosigs during a take.
+		Returns back to take whenever finished.
+		By default, it will return to take at [time played take] + [time played alert], similar to seamless transition (st).
+		If you want it to return to start of take track, use "restart" metadata on take theme.
+		If you want take to resume where it stopped, use "return" metadata on take theme.
+
+#### Trackset Metadata
+
+Added metadata for institution.
+
+```
+center
+	Makes the trackset play only on central in Institution.
+north
+	Makes the trackset play only on central in Government.
+south
+	Makes the trackset play only on central in Industry.
+west
+	Makes the trackset play only on central in Temple.
+east
+	Makes the trackset play only on central in Power.
+anyreg - Any Region
+	Makes the trackset play on any region.
+	Please not *not* adding this on a trackset will make it act as a fallback trackset (Never played unless no other tracksets to play).
+nsbr - No Switch Between Regions
+	Does not switch tracks when crossing regions. When selected, will continue to play until hold.
+```
