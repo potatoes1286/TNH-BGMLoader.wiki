@@ -70,6 +70,7 @@ soundtrack/
 	take_[timing]_[metadata]_[identifier]/
 		takeintro_[metadata]_[identifier].ogg [OPTIONAL]
 		take_[metadata]_[identifier].ogg
+		alert_[metadata]_[identifier].ogg
 	preview_loop.ogg [OPTIONAL] *Incompatible with preview.
 	preview.ogg [OPTIONAL] *Incompatible with preview_loop.
 ```
@@ -103,6 +104,13 @@ Type identifies where this song should be played. The types are:
 	take
 		Plays after the takeintro, if it exists.
 		Keep this on loop.
+		
+	alert - Optional
+		Plays whenever in a fight with Sosigs during a take.
+		Returns back to take whenever finished.
+		By default, it will return to take at [time played take] + [time played alert], similar to seamless transition (st).
+		If you want it to return to start of take track, use "restart" metadata on take theme.
+		If you want take to resume where it stopped, use "return" metadata on take theme.
 
 ### Hold types
 
@@ -278,7 +286,7 @@ This can be useful if two sets have the same timings. (Example: `hold_1_AwesomeB
 When two soundtracks or tracks can be played, such as the example above, a random one will be picked.
 
 
-## Metadata
+## Track Metadata
 
 Metadata is for more advanced users.
 
@@ -335,7 +343,25 @@ Note that the track is set to finish 3 seconds *after* the actual failure time, 
 
 Incompatible with `st`.
 
+## Trackset Metadata
 
+```
+center
+	Makes the trackset play only on central in Institution.
+north
+	Makes the trackset play only on central in Government.
+south
+	Makes the trackset play only on central in Industry.
+west
+	Makes the trackset play only on central in Temple.
+east
+	Makes the trackset play only on central in Power.
+anyreg - Any Region
+	Makes the trackset play on any region.
+	Please not *not* adding this on a trackset will make it act as a fallback trackset (Never played unless no other tracksets to play).
+nsbr - No Switch Between Regions
+	Does not switch tracks when crossing regions. When selected, will continue to play until hold.
+```
 
 # Alternate Formats
 
@@ -359,6 +385,7 @@ soundtrack/
 	take_[timing]_[metadata]_[identifier]/
 		takeintro_[metadata]_[identifier].ogg [OPTIONAL]
 		take_[metadata]_[identifier].ogg
+		alert_[metadata]_[identifier].ogg
 	preview_loop.ogg [OPTIONAL] *Incompatible with preview.
 	preview.ogg [OPTIONAL] *Incompatible with preview_loop.
 ```
@@ -382,6 +409,7 @@ soundtrack/
 		orbfailure_[identifier].ogg	[OPTIONAL]
 		takeintro_[metadata]_[identifier].ogg [OPTIONAL]
 		take_[metadata]_[identifier].ogg
+		alert_[metadata]_[identifier].ogg
 	preview_loop.ogg [OPTIONAL] *Incompatible with preview.
 	preview.ogg [OPTIONAL] *Incompatible with preview_loop.
 ```
