@@ -345,7 +345,7 @@ Incompatible with `st`.
 
 ## Trackset Metadata
 
-(Please note that the below metadata are Institution specific. They make no difference outside of Institution.
+(Please note that the below metadata are Institution specific. They make no difference outside of Institution.)
 
 ```
 center
