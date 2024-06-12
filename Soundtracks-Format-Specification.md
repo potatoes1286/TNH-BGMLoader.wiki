@@ -109,8 +109,8 @@ Type identifies where this song should be played. The types are:
 		Plays whenever in a fight with Sosigs during a take.
 		Returns back to take whenever finished.
 		By default, it will return to take at [time played take] + [time played alert], similar to seamless transition (st).
-		If you want it to return to start of take track, use "restart" metadata on take theme.
-		If you want take to resume where it stopped, use "return" metadata on take theme.
+		If you want it to return to start of take track, use "restart" metadata on alert theme.
+		If you want take to resume where it stopped, use "return" metadata on alert theme.
 
 ### Hold types
 
