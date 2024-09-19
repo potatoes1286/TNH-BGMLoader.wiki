@@ -70,7 +70,7 @@ soundtrack/
 	take_[timing]_[metadata]_[identifier]/
 		takeintro_[metadata]_[identifier].ogg [OPTIONAL]
 		take_[metadata]_[identifier].ogg
-		alert_[metadata]_[identifier].ogg
+		alert_[metadata]_[identifier].ogg [OPTIONAL]
 	preview_loop.ogg [OPTIONAL] *Incompatible with preview.
 	preview.ogg [OPTIONAL] *Incompatible with preview_loop.
 ```
@@ -388,7 +388,7 @@ soundtrack/
 	take_[timing]_[metadata]_[identifier]/
 		takeintro_[metadata]_[identifier].ogg [OPTIONAL]
 		take_[metadata]_[identifier].ogg
-		alert_[metadata]_[identifier].ogg
+		alert_[metadata]_[identifier].ogg [OPTIONAL]
 	preview_loop.ogg [OPTIONAL] *Incompatible with preview.
 	preview.ogg [OPTIONAL] *Incompatible with preview_loop.
 ```
@@ -412,7 +412,7 @@ soundtrack/
 		orbfailure_[identifier].ogg	[OPTIONAL]
 		takeintro_[metadata]_[identifier].ogg [OPTIONAL]
 		take_[metadata]_[identifier].ogg
-		alert_[metadata]_[identifier].ogg
+		alert_[metadata]_[identifier].ogg [OPTIONAL]
 	preview_loop.ogg [OPTIONAL] *Incompatible with preview.
 	preview.ogg [OPTIONAL] *Incompatible with preview_loop.
 ```
