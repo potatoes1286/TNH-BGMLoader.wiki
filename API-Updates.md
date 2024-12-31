@@ -1,5 +1,7 @@
 This is a short article to bring mod developers up to speed with backend API changes.
 
+Remember that if you are going to use a new system, you must update your minimum version for your mod.
+
 ## Update
 
 ### 4.1.0
