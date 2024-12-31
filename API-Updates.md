@@ -1,4 +1,4 @@
-This is a short article to bring you to speed with new updates, for mod developers.
+This is a short article to bring mod developers up to speed with backend API changes.
 
 ## Update
 
