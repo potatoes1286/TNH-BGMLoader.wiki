@@ -32,8 +32,7 @@ east
 	Makes the trackset play only in Power in Institution.
 anyreg - Any Region
 	Makes the trackset play on any region.
-	Please not *not* adding this on a trackset will make it act as a fallback trackset
-	(Never played unless no other tracksets to play).
+	Please note that if none of anyreg, center, north, south, west, or east is present in a trackset, it will be treated as a "fallback", i.e only played if no other track meets the region criteria.
 nsbr - No Switch Between Regions
 	Does not switch tracks when crossing regions. When selected, will continue to play until hold.
 ```
