@@ -24,7 +24,8 @@ icon.png, manifest.json, README.md and potentially CHANGELOG.md are all for Thun
 * `use_alt_death_on_head_explode: [true/false], default false` Self-explanatory.
 * `less_talkative_skirmish: [true/false], default false` Self-explanatory.
 
-`plugins/resources/voicelines/..`
+Navigate to `plugins/resources/voicelines/..`.
+
 Inside you will find a ton of folders. These folders dictate when the voiceline will be used. At some point, i should catalogue when each one of them occurs but they should all be rather self-explanatory. In each folder, place .wav or .ogg files (ogg preferred) indicating voiceline.
 
 * `unused` is for sound files you are not using right now. You probably shouldn't have anything in here when you upload your mod.
