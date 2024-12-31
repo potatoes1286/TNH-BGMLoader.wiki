@@ -1,3 +1,8 @@
+**Please note that banks are deprecated and are NOT recommended for new bgms! Please use the soundtrack system instead.**
+
+***
+
+
 This article is about _loading_ BGM songs into TnH. It is not about _making_ BGMs. For creating BGMs for TnH, please see [Sora's tutorial on making BGM songs.](https://h3vr-modding.github.io/wiki/creating/asset_replacement/tnh_music/hold_music.html)
 
 It can also be helpful to download and look at an existing mod that works for reference, if you are confused.
