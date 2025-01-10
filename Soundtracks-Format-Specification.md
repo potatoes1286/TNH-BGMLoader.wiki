@@ -246,9 +246,7 @@ Glob timings
 ... you get the idea.
 ```
 
-Please do not mix two or more globs!
-
-EG: `0-2,4` and `1,ge3` is INVALID!
+As of 4.3.0, glob mixing is supported (e.g `0-2,ge6`)
 
 General timings
 
