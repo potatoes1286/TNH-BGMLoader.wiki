@@ -4,6 +4,20 @@ Remember that if you are going to use a new system, you must update your minimum
 
 ## Update
 
+### 4.3.0
+
+#### .ogg support
+
+.ogg support has been added for announcers, sosigvls
+
+Simply replace your .wav files in your mod with .ogg files. This should lead to a great deal in mod size reduction.
+
+#### Better Glob Support
+
+Thank you to O-Deka-K for implementing this.
+
+Mixed globs are now allowed. Where formerly something like `0-2,4,ge6` was not allowed (0-2 and ge6 are both considered "globs"), it is now.
+
 ### 4.1.0
 
 #### Track Types
