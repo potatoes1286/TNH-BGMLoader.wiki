@@ -1,8 +1,3 @@
-
-Please note: as of writing, the current version of Potatoes' Sound Loader is 4.1.3 which ONLY SUPPORTS .WAV. The upcoming version 4.2.0 supports wav and ogg. If i somehow haven't gotten around to uploading it yet, you must go into the manifest.json and project.yaml and downgrade the supported version from 4.2.0 to 3.0.0 and only use .wav, or else the mod will refuse to load.
-
-***
-
 Voiceline sets, aka VLS, are the lines used by Sosigs while fighting and faffing about.
 
 To begin, go to the examples folder and download [author-my_awesome_sosig_vls_mod-1.0.0](https://github.com/potatoes1286/TNH-BGMLoader/blob/main/examples/author-my_awesome_sosig_vls_mod-1.0.0.zip) by pressing the three dots on the top right and selecting "Download" (ctrl + shift + s).
