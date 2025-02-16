@@ -307,20 +307,25 @@ My recommendation is to keep it longer and low energy, similar to a main menu mu
 
 ### Institution
 
-There are five extra Institution tags:
+There are five extra trackset metadata tags for Institution:
 ```
 center
 north
 south
 west
 east
-anyreg```
+anyreg
+nsbr
+```
+
+Example: `hold_0_centre-north_MyTrackset`
 
 If you attach these metadata tags on your track, it will only play those tracks in those locations in Institution. It will have no effect outside Institution.
 
-anyreg stats for Any Region, and allows it to be played in any region.
+`anyreg` stats for Any Region, and allows it to be played in any region.
 
 Notably, if your track does NOT have any Institution tag, the song will not change between regions.
 
+`nsbr`, or "No Switch Between Region", does the same thing above. As an example, take `take_0_nsbr-north_MyTrackSet`. This trackset will begin playing if you enter the north region, but when you leave it, it will not switch to a different trackset.
 
 See? It's that simple! For more information, check out the format document for in depth documentation on everything.
