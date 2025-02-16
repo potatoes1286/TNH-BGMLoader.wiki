@@ -305,4 +305,22 @@ soundtrack/
 This will keep a looping preview in the main menu until game start.
 My recommendation is to keep it longer and low energy, similar to a main menu music track
 
-See? It's that simple! For more information, check out the format document for indepth documentation on everything.
+### Institution
+
+There are five extra Institution tags:
+```
+center
+north
+south
+west
+east
+anyreg```
+
+If you attach these metadata tags on your track, it will only play those tracks in those locations in Institution. It will have no effect outside Institution.
+
+anyreg stats for Any Region, and allows it to be played in any region.
+
+Notably, if your track does NOT have any Institution tag, the song will not change between regions.
+
+
+See? It's that simple! For more information, check out the format document for in depth documentation on everything.
